@@ -16,6 +16,14 @@ Document your testing by selecting View -> Show Terminal in BlueJ and then Selec
 [Test Stage 1](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app211-enrollments/tests/Test01.txt)
 
 ## NEW REQUIREMENTS
+1. A new class called Module
+2. Variables for the code, title and credit value for a Module
+3. Methods to get the value of those variables
+4. A method to set a value for the module's credit.
+5. A method to print all the details of a module.
+6. A new variable so that a course can contain one module
+7. A method in the course class to add a module to a course.
+8. A modified Course print method that prints the details of the course and the module
 
 ## TESTING REQUIREMENTS STAGE 2
 
