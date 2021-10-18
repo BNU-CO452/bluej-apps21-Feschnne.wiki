@@ -38,6 +38,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 *To be replaced by a link to the students own text file*  
 
 [Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app211-enrollments/tests/Test01.txt)
+[Tests Stage 1.1](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app211-enrollments/tests/Test01%2C1.txt)
 
 ## New Requirements
 1. A new class called Module
