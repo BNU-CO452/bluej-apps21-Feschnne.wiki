@@ -64,7 +64,9 @@ The following tests should be carried out first without any coding:-
 
 ![Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app212-grades/tests/STAGE1.screenshot.png)
 
-[Testing Stage 1.txt](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app212-grades/tests/STAGE1test.txt)
+[Testing Stage 1](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app212-grades/tests/STAGE1test.txt)
+
+[Testing Stage 1.1(w/credit&mark)](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app212-grades/tests/STAGE1testCR%26Mark.txt)
 
 
 ## Testing Stage 2
