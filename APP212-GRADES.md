@@ -1,7 +1,5 @@
 # App21-02: Grades
 ## Description
-This application is modelled on the real situation of completing a BSc (Hons) Degree at Bucks New University, if 
-you are unfamiliar with that please read [The BSc Awards wiki page](https://github.com/BNU-CO452/BlueJ-Apps/wiki/BSc-Awards).
 
 The applications is used to calculate the final mark and grade for a student who has completed four modules as part of their course.  To complete a module the students must be awarded a mark of 40% or more.
 
@@ -109,7 +107,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 1. Limitation; Module cannot acces different course.
 2. Limitation; No user interface.
 3. Feature; gives you a final grade.
-4. Improvement; it could have a method to calculate the average of a module
+4. Improvement; it could have a method to calculate the average mark of a module
 that gets marks from different tca/assignaments so then it can print out a single
-mark (would be the average of those assignaments.)
-5. Improvement; it could add a comment based on the final grade after it is printed out. 
+mark (would be the average of those marks.)
+5. Limitation; no final grade can be calculated unless the student has completed four modules
