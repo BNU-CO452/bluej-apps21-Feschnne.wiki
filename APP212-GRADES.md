@@ -106,8 +106,10 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. Limitation; Module cannot acces different course.
+2. Limitation; No user interface.
+3. Feature; gives you a final grade.
+4. Improvement; it could have a method to calculate the average of a module
+that gets marks from different tca/assignaments so then it can print out a single
+mark (would be the average of those assignaments.)
+5. Improvement; it could add a comment based on the final grade after it is printed out. 
