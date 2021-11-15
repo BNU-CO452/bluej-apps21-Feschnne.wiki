@@ -48,10 +48,6 @@ Test your app by:-
 10. Add the two products to the stock list
 11. Print the details of the stock list
 
-*to be replaced by the student*
-![Product Tests](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/app213-tests.jpg)
-
-*this image should be replaced by a screen shot taken by the student*
 
 ### Stage 2: Testing StockDemo
 Test stage 2 of your app by:-
@@ -65,18 +61,22 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-<em>To be added by the student</em>
+SCREENSHOT STAGE 1&2
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()     
-[A Link to the Terminal Window Printout of Tests Stage 2]()        
+![Testing stage 1&2 Screenshot](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app213-products/tests/STAGE1%262.screenshot.png)
+
+TRANSCRIPT STAGE 1&2
+
+[Testing stage 1&2 transcript](https://github.com/BNU-CO452/bluej-apps21-Feschnne/blob/master/app213-products/tests/STAGE1%262test.txt)
+    
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
 
-<em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+
+1. Improvement; could have a section for those products that haven't been delivered.
+2. Improvement; could have a section for those products that have been returned.
+3. Improvement; could have a section that warns the user for the low stock products.
+4. Improvement; could have a section which clusters products of the same brand.
+5. Improvement; could add comments when contacting the supplier is needed.
