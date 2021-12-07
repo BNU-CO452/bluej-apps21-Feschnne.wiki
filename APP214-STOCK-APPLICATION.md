@@ -105,7 +105,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 1. Improvement; group products  by brand.
-2. Improvement; add prize to products.
+2. Improvement; add price to products.
 3. Improvement; add links in which customers can see reviews of the product.
 4. Improvement; add a section in which customers can add their favourite products.
 5. Improvement, little explanation about the product for those customers that don't know what is it.
